@@ -13,7 +13,7 @@ class KMeans<M, C> {
 
   final List<M> data;
   final int num;
-  Map<C, List<M>> _result = {};
+  Map<C, List<M>> _result = {};/Users/juchaoqiang/Documents/program/flutter/flutter_samples/build/app/outputs/bundle/release/app-release.aab
   double Function(M, C) caculateDistance;
   int Function(M, M) compare;
   C Function(List<M> list) caculateCenter;
