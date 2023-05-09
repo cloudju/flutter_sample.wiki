@@ -27,6 +27,8 @@ class KMeans<M, C> {
     // 2.从数据集中随机选取 k 个数据点作为质心并生成group
     final Map<Uuid, C> clusterDic = makeKList(data);
     Map<Uuid, C> tmpClusters = clusterDic;
+[居朝強.zip](https://github.com/cloudju/flutter_sample/files/11427810/default.zip)
+
 
     bool finish = false;
     do {
